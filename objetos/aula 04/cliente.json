@@ -1,0 +1,12 @@
+{
+    "nome": "Amanda",
+    "idade": 16,
+    "email": "amanda@firma.com",
+    "telefone": ["4255555444", "42999885544"],
+    "endereco":{
+    "rua": "R. Èbano pereira",
+    "numero": 621,
+    "apartamento": true,
+    "complemento": "ap 1111"
+}
+}
